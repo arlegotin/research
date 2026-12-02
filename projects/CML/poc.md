@@ -1,5 +1,7 @@
 # Counterfactual Memory Learning: Research and Local Proof-of-Concept Plan
 
+> The proof of concept was completed on 2 December 2026. The compact audit matched dense replay on the test stream. The binary gate learned some useful write timing, and the count dictionary had the highest accuracy on the synthetic task with stable item IDs. [Audit measurements](https://github.com/arlegotin/counterfactual-memory-learning/blob/main/docs/results/2026-12-02-development.md) · [Direct-learning results](https://github.com/arlegotin/counterfactual-memory-learning/blob/main/docs/results/2026-12-02-direct-learning.md)
+
 **Research date:** 13 October 2026  
 **Execution target:** one MacBook Pro with an M3 Max; actual unified memory, storage, operating system, and available acceleration must be discovered.  
 **Deliverable type:** standalone research handoff, including executable specifications and small checks already performed.  
