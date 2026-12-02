@@ -1,5 +1,7 @@
 # Research and proof-of-concept plan: refinement-invariant learning for operator circuits
 
+> The 2 December 2026 closeout documents the theorem, the measured tradeoff between rewrite discrepancy, gradient alignment and update cost, and the partial training comparison. [Research closeout](https://github.com/arlegotin/refinement-invariance/blob/main/docs/research-closeout.md)
+
 **Research date:** 31 October 2026  
 **Target:** A MacBook Pro with an M3 Max; actual RAM, storage and macOS are not yet known  
 **Status:** Research and planning completed; small verification experiments executed on Linux, not on the target Mac  

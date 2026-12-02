@@ -1,5 +1,7 @@
 # Selective Exact Computation: research and local proof-of-concept plan
 
+> The 2 December 2026 closeout records the published prototype, same-draw checks, development timings, and experiments deferred after the study. [Results and closeout](https://github.com/arlegotin/selective-exact-computation/blob/main/RESULTS.md)
+
 **Research date:** 30 October 2026.  
 **Target:** one MacBook Pro with an M3 Max; actual memory, free storage, operating system, and GPU configuration must be discovered.  
 **Deliverable status:** researched, audited implementation plan; no M3 performance experiment has been executed.  

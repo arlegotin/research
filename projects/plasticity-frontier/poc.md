@@ -1,5 +1,7 @@
 # Prepared learning at a zero predictor: research and local proof-of-concept plan
 
+> The 2 December 2026 update adds a nonlinear construction, three exploratory pilots, and the record of an interrupted protected run to the published linear study. [Linear results](https://github.com/arlegotin/plasticity-frontier/blob/main/docs/results/2026-11-03-source0b493b1-verdict.md) · [Nonlinear closeout](https://github.com/arlegotin/plasticity-frontier/blob/main/docs/nonlinear_v1/results.md)
+
 **Research date:** 31 October 2026.  
 **Target machine:** one MacBook Pro with an M3 Max; actual memory, storage, macOS, and installed software must be discovered.  
 **Recommended direction:** an exact **joint initialization-norm, trainable-parameter-count, and one-step-risk frontier** for scalar-output deep linear networks, followed by tests of numerical stability, estimated task priors, and actual computational cost.  

@@ -1,5 +1,7 @@
 # PoC execution brief: does rational feedback sharing make a smaller arithmetic circuit?
 
+> The 2 December 2026 closeout records the exact divider implementation, the six complete 16-bit comparisons, and the partial 32-bit study. [Technical closeout](https://github.com/arlegotin/rational-feedback-circuits/blob/main/docs/CLOSEOUT.md)
+
 **Audience:** an autonomous coding agent configured as **gpt-6.1-sol, xhigh reasoning**.  
 **Prepared:** 2 November 2026.  
 **Deliverable from you:** an executed, reproducible local research study, subject to the evidence gates below. This document is the plan; the PoC has not already been implemented or benchmarked.  
